@@ -1,0 +1,44 @@
+{
+  "title": "Máy tính lượng tử và Bitcoin",
+  "voice": { "provider": "edge", "voiceId": "vi-VN-NamMinhNeural", "speed": 0.88 },
+  "scenes": [
+    {
+      "id": "hook",
+      "voice": "Nhiều người nghĩ máy tính lượng tử sẽ phá Bitcoin trong một ngày.",
+      "highlight": ["lượng tử", "Bitcoin", "một ngày"],
+      "visual": { "type": "ParticleModel", "model": "quantumChandelier", "spin": 16 },
+      "camera": "push-in"
+    },
+    {
+      "id": "cu-lat",
+      "voice": "Đó không phải cách nó hoạt động.",
+      "visual": { "type": "BigStatement", "lines": ["ĐÓ", "KHÔNG PHẢI", "CÁCH NÓ", "HOẠT ĐỘNG."], "accent": "KHÔNG PHẢI" },
+      "hold": 0.6
+    },
+    {
+      "id": "dia-chi",
+      "voice": "Địa chỉ bắt đầu bằng bê xê một quy chỉ lộ ra mã băm của khóa.",
+      "caption": "Địa chỉ bắt đầu bằng bc1q chỉ lộ ra mã băm của khóa",
+      "highlight": ["bc1q", "mã băm"],
+      "visual": { "type": "CodeReveal", "text": "bc1qw508d6qejxtdg4y5r3zarvary0c5xw7kv8f3t4", "prefix": "bc1q", "icon": "key", "reveal": [0.3, 2.4] }
+    },
+    {
+      "id": "quy-mo",
+      "voice": "Khoảng hai mươi hai nghìn địa chỉ.",
+      "caption": "Khoảng 22.000 địa chỉ",
+      "highlight": ["22.000"],
+      "visual": [
+        { "type": "ParticleField", "shape": "columns", "count": 22000 },
+        { "type": "NumberReveal", "value": 22000, "y": 0.24, "count": [0.2, 1.5] }
+      ],
+      "camera": "field-glide",
+      "hold": 0.7
+    },
+    {
+      "id": "ket",
+      "voice": "Không có nút bấm. Còn sáu mươi năm.",
+      "visual": { "type": "BigStatement", "lines": ["KHÔNG CÓ", "NÚT BẤM.", "CÒN", "60 NĂM."], "accent": "60 NĂM", "exitSec": 1.3 },
+      "hold": 1.6
+    }
+  ]
+}

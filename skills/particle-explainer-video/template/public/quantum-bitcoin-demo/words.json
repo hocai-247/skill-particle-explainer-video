@@ -1,0 +1,301 @@
+{
+ "provider": "edge",
+ "voiceId": "vi-VN-NamMinhNeural",
+ "scenes": {
+  "hook": {
+   "voice": "Nhiều người nghĩ máy tính lượng tử sẽ phá Bitcoin trong một ngày.",
+   "audio": "hook-2232b994.mp3",
+   "duration": 3.506,
+   "timing": "provider",
+   "words": [
+    {
+     "text": "Nhiều",
+     "start": 0,
+     "end": 0.163
+    },
+    {
+     "text": "người",
+     "start": 0.163,
+     "end": 0.404
+    },
+    {
+     "text": "nghĩ",
+     "start": 0.404,
+     "end": 0.66
+    },
+    {
+     "text": "máy",
+     "start": 0.66,
+     "end": 0.844
+    },
+    {
+     "text": "tính",
+     "start": 0.845,
+     "end": 1.086
+    },
+    {
+     "text": "lượng",
+     "start": 1.086,
+     "end": 1.356
+    },
+    {
+     "text": "tử",
+     "start": 1.356,
+     "end": 1.683
+    },
+    {
+     "text": "sẽ",
+     "start": 1.683,
+     "end": 1.896
+    },
+    {
+     "text": "phá",
+     "start": 1.896,
+     "end": 2.165
+    },
+    {
+     "text": "Bitcoin",
+     "start": 2.165,
+     "end": 2.691
+    },
+    {
+     "text": "trong",
+     "start": 2.691,
+     "end": 2.904
+    },
+    {
+     "text": "một",
+     "start": 2.904,
+     "end": 3.103
+    },
+    {
+     "text": "ngày.",
+     "start": 3.103,
+     "end": 3.43
+    }
+   ]
+  },
+  "cu-lat": {
+   "voice": "Đó không phải cách nó hoạt động.",
+   "audio": "cu-lat-13d58bfc.mp3",
+   "duration": 1.857,
+   "timing": "provider",
+   "words": [
+    {
+     "text": "Đó",
+     "start": 0,
+     "end": 0.217
+    },
+    {
+     "text": "không",
+     "start": 0.217,
+     "end": 0.501
+    },
+    {
+     "text": "phải",
+     "start": 0.501,
+     "end": 0.728
+    },
+    {
+     "text": "cách",
+     "start": 0.728,
+     "end": 0.956
+    },
+    {
+     "text": "nó",
+     "start": 0.956,
+     "end": 1.155
+    },
+    {
+     "text": "hoạt",
+     "start": 1.155,
+     "end": 1.396
+    },
+    {
+     "text": "động.",
+     "start": 1.396,
+     "end": 1.794
+    }
+   ]
+  },
+  "dia-chi": {
+   "voice": "Địa chỉ bắt đầu bằng bê xê một quy chỉ lộ ra mã băm của khóa.",
+   "audio": "dia-chi-8ae6aa46.mp3",
+   "duration": 3.845,
+   "timing": "provider",
+   "words": [
+    {
+     "text": "Địa",
+     "start": 0,
+     "end": 0.156
+    },
+    {
+     "text": "chỉ",
+     "start": 0.156,
+     "end": 0.341
+    },
+    {
+     "text": "bắt",
+     "start": 0.341,
+     "end": 0.54
+    },
+    {
+     "text": "đầu",
+     "start": 0.54,
+     "end": 0.781
+    },
+    {
+     "text": "bằng",
+     "start": 0.781,
+     "end": 1.037
+    },
+    {
+     "text": "bê",
+     "start": 1.037,
+     "end": 1.207
+    },
+    {
+     "text": "xê",
+     "start": 1.207,
+     "end": 1.506
+    },
+    {
+     "text": "một",
+     "start": 1.506,
+     "end": 1.747
+    },
+    {
+     "text": "quy",
+     "start": 1.747,
+     "end": 1.946
+    },
+    {
+     "text": "chỉ",
+     "start": 1.946,
+     "end": 2.145
+    },
+    {
+     "text": "lộ",
+     "start": 2.145,
+     "end": 2.415
+    },
+    {
+     "text": "ra",
+     "start": 2.415,
+     "end": 2.614
+    },
+    {
+     "text": "mã",
+     "start": 2.614,
+     "end": 2.869
+    },
+    {
+     "text": "băm",
+     "start": 2.869,
+     "end": 3.139
+    },
+    {
+     "text": "của",
+     "start": 3.139,
+     "end": 3.295
+    },
+    {
+     "text": "khóa.",
+     "start": 3.295,
+     "end": 3.764
+    }
+   ]
+  },
+  "quy-mo": {
+   "voice": "Khoảng hai mươi hai nghìn địa chỉ.",
+   "audio": "quy-mo-319c8990.mp3",
+   "duration": 1.949,
+   "timing": "provider",
+   "words": [
+    {
+     "text": "Khoảng",
+     "start": 0,
+     "end": 0.273
+    },
+    {
+     "text": "hai",
+     "start": 0.273,
+     "end": 0.486
+    },
+    {
+     "text": "mươi",
+     "start": 0.486,
+     "end": 0.642
+    },
+    {
+     "text": "hai",
+     "start": 0.642,
+     "end": 0.898
+    },
+    {
+     "text": "nghìn",
+     "start": 0.898,
+     "end": 1.167
+    },
+    {
+     "text": "địa",
+     "start": 1.167,
+     "end": 1.366
+    },
+    {
+     "text": "chỉ.",
+     "start": 1.366,
+     "end": 1.878
+    }
+   ]
+  },
+  "ket": {
+   "voice": "Không có nút bấm. Còn sáu mươi năm.",
+   "audio": "ket-3297049d.mp3",
+   "duration": 3.287,
+   "timing": "provider",
+   "words": [
+    {
+     "text": "Không",
+     "start": 0,
+     "end": 0.235
+    },
+    {
+     "text": "có",
+     "start": 0.235,
+     "end": 0.406
+    },
+    {
+     "text": "nút",
+     "start": 0.406,
+     "end": 0.647
+    },
+    {
+     "text": "bấm.",
+     "start": 0.647,
+     "end": 1.031
+    },
+    {
+     "text": "Còn",
+     "start": 1.989,
+     "end": 2.373
+    },
+    {
+     "text": "sáu",
+     "start": 2.373,
+     "end": 2.671
+    },
+    {
+     "text": "mươi",
+     "start": 2.671,
+     "end": 2.884
+    },
+    {
+     "text": "năm.",
+     "start": 2.884,
+     "end": 3.225
+    }
+   ]
+  }
+ }
+}

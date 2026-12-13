@@ -1,0 +1,599 @@
+{
+  "title": "Component catalog",
+  "voice": {
+    "provider": "silent"
+  },
+  "theme": {
+    "accent": "#FF4D3D",
+    "accentWords": [
+      "cảnh báo"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "model-quantum",
+      "voice": "Buồng làm lạnh lượng tử nhiều tầng",
+      "highlight": [
+        "lượng tử"
+      ],
+      "visual": {
+        "type": "ParticleModel",
+        "model": "quantumChandelier"
+      },
+      "camera": "orbit",
+      "hold": 1.2
+    },
+    {
+      "id": "model-coin",
+      "voice": "Đồng coin có ký hiệu khắc nổi",
+      "highlight": [
+        "coin"
+      ],
+      "visual": {
+        "type": "ParticleModel",
+        "model": "coin",
+        "symbol": "₿",
+        "rotation": [
+          0,
+          -32,
+          0
+        ],
+        "spin": 18
+      },
+      "enter": "push-in",
+      "hold": 1.2
+    },
+    {
+      "id": "model-key",
+      "voice": "Khóa bí mật mở được ví của bạn",
+      "highlight": [
+        "Khóa bí mật"
+      ],
+      "visual": {
+        "type": "ParticleModel",
+        "model": "key",
+        "rotation": [
+          0,
+          -20,
+          -28
+        ]
+      },
+      "hold": 1.2
+    },
+    {
+      "id": "model-lockbox",
+      "voice": "Hộp khóa giữ chữ ký an toàn",
+      "highlight": [
+        "chữ ký"
+      ],
+      "visual": {
+        "type": "ParticleModel",
+        "model": "lockBox",
+        "rotation": [
+          0,
+          -28,
+          0
+        ]
+      },
+      "camera": "crane-down",
+      "hold": 1.2
+    },
+    {
+      "id": "model-wallet",
+      "voice": "Địa chỉ ví không phải là ví",
+      "highlight": [
+        "Địa chỉ ví"
+      ],
+      "visual": {
+        "type": "ParticleModel",
+        "model": "wallet",
+        "rotation": [
+          8,
+          -30,
+          0
+        ]
+      },
+      "enter": "rack-focus",
+      "exit": "rack-focus",
+      "hold": 1.2
+    },
+    {
+      "id": "model-server",
+      "voice": "Máy chủ chạy suốt ngày đêm",
+      "highlight": [
+        "Máy chủ"
+      ],
+      "visual": {
+        "type": "ParticleModel",
+        "model": "serverRack",
+        "rotation": [
+          0,
+          -34,
+          0
+        ]
+      },
+      "camera": "low-angle",
+      "hold": 1.2
+    },
+    {
+      "id": "model-chain",
+      "voice": "Mỗi khối nối chặt với khối trước",
+      "highlight": [
+        "nối chặt"
+      ],
+      "visual": {
+        "type": "ParticleModel",
+        "model": "chainLink",
+        "rotation": [
+          0,
+          10,
+          18
+        ]
+      },
+      "hold": 1.2
+    },
+    {
+      "id": "model-bank",
+      "voice": "Ngân hàng giữ tiền của bạn",
+      "highlight": [
+        "Ngân hàng"
+      ],
+      "visual": {
+        "type": "ParticleModel",
+        "model": "bank",
+        "rotation": [
+          0,
+          -28,
+          0
+        ]
+      },
+      "hold": 1.2
+    },
+    {
+      "id": "model-ledger",
+      "voice": "Cuốn sổ ghi mọi giao dịch",
+      "highlight": [
+        "Cuốn sổ"
+      ],
+      "visual": {
+        "type": "ParticleModel",
+        "model": "ledger",
+        "rotation": [
+          0,
+          -28,
+          0
+        ]
+      },
+      "hold": 1.2
+    },
+    {
+      "id": "model-blockchain",
+      "voice": "Các khối nối nhau thành chuỗi",
+      "highlight": [
+        "thành chuỗi"
+      ],
+      "visual": {
+        "type": "ParticleModel",
+        "model": "blockChain",
+        "rotation": [
+          0,
+          -28,
+          0
+        ]
+      },
+      "hold": 1.2
+    },
+    {
+      "id": "model-pickaxe",
+      "voice": "Thợ đào tìm ra khối mới",
+      "highlight": [
+        "Thợ đào"
+      ],
+      "visual": {
+        "type": "ParticleModel",
+        "model": "pickaxe",
+        "rotation": [
+          0,
+          -28,
+          0
+        ]
+      },
+      "hold": 1.2
+    },
+    {
+      "id": "model-fingerprint",
+      "voice": "Dấu vân tay của mỗi khối",
+      "highlight": [
+        "Dấu vân tay"
+      ],
+      "visual": {
+        "type": "ParticleModel",
+        "model": "fingerprint",
+        "rotation": [
+          0,
+          -28,
+          0
+        ]
+      },
+      "hold": 1.2
+    },
+    {
+      "id": "model-hourglass",
+      "voice": "Đồng hồ cát đếm thời gian",
+      "highlight": [
+        "thời gian"
+      ],
+      "visual": {
+        "type": "ParticleModel",
+        "model": "hourglass",
+        "rotation": [
+          0,
+          -28,
+          0
+        ]
+      },
+      "hold": 1.2
+    },
+    {
+      "id": "model-shield",
+      "voice": "Lá chắn bảo vệ tài sản",
+      "highlight": [
+        "Lá chắn"
+      ],
+      "visual": {
+        "type": "ParticleModel",
+        "model": "shield",
+        "rotation": [
+          0,
+          -28,
+          0
+        ]
+      },
+      "hold": 1.2
+    },
+    {
+      "id": "model-phone",
+      "voice": "Ứng dụng ví trên điện thoại",
+      "highlight": [
+        "điện thoại"
+      ],
+      "visual": {
+        "type": "ParticleModel",
+        "model": "phone",
+        "rotation": [
+          0,
+          -28,
+          0
+        ]
+      },
+      "hold": 1.2
+    },
+    {
+      "id": "model-chip",
+      "voice": "Con chip chạy mô hình AI",
+      "highlight": [
+        "Con chip"
+      ],
+      "visual": {
+        "type": "ParticleModel",
+        "model": "chip",
+        "rotation": [
+          0,
+          -28,
+          0
+        ]
+      },
+      "hold": 1.2
+    },
+    {
+      "id": "model-globe",
+      "voice": "Mạng lưới phủ khắp thế giới",
+      "highlight": [
+        "khắp thế giới"
+      ],
+      "visual": {
+        "type": "ParticleModel",
+        "model": "globe",
+        "rotation": [
+          0,
+          -28,
+          0
+        ]
+      },
+      "hold": 1.2
+    },
+    {
+      "id": "model-anonymous",
+      "voice": "Một người giấu tên",
+      "highlight": [
+        "giấu tên"
+      ],
+      "visual": {
+        "type": "ParticleModel",
+        "model": "anonymous",
+        "rotation": [
+          0,
+          -28,
+          0
+        ]
+      },
+      "hold": 1.2
+    },
+    {
+      "id": "model-coinstack",
+      "voice": "Phần thưởng tăng dần",
+      "highlight": [
+        "Phần thưởng"
+      ],
+      "visual": {
+        "type": "ParticleModel",
+        "model": "coinStack",
+        "rotation": [
+          0,
+          -28,
+          0
+        ]
+      },
+      "hold": 1.2
+    },
+    {
+      "id": "model-magnifier",
+      "voice": "Ai cũng kiểm tra được",
+      "highlight": [
+        "kiểm tra"
+      ],
+      "visual": {
+        "type": "ParticleModel",
+        "model": "magnifier",
+        "rotation": [
+          0,
+          -28,
+          0
+        ]
+      },
+      "hold": 1.2
+    },
+    {
+      "id": "model-scales",
+      "voice": "Cân nhắc lợi ích và rủi ro",
+      "highlight": [
+        "rủi ro"
+      ],
+      "visual": {
+        "type": "ParticleModel",
+        "model": "scales",
+        "rotation": [
+          0,
+          -28,
+          0
+        ]
+      },
+      "hold": 1.2
+    },
+    {
+      "id": "morph",
+      "voice": "Từ đồng coin thành chìa khóa rồi thành hộp khóa kín",
+      "highlight": [
+        "chìa khóa"
+      ],
+      "visual": {
+        "type": "ParticleMorph",
+        "models": [
+          "coin",
+          "key",
+          "lockBox"
+        ],
+        "spin": 10
+      },
+      "hold": 1.2
+    },
+    {
+      "id": "network-mesh",
+      "voice": "Mọi người cùng nối với nhau",
+      "highlight": [
+        "cùng nối"
+      ],
+      "visual": {
+        "type": "ParticleNetwork",
+        "layout": "mesh"
+      },
+      "hold": 1.4
+    },
+    {
+      "id": "network-hub",
+      "voice": "Tất cả phụ thuộc một trung tâm",
+      "highlight": [
+        "một trung tâm"
+      ],
+      "visual": {
+        "type": "ParticleNetwork",
+        "layout": "hub"
+      },
+      "hold": 1.4
+    },
+    {
+      "id": "chart-candles",
+      "voice": "Giá lên xuống thất thường",
+      "highlight": [
+        "thất thường"
+      ],
+      "visual": {
+        "type": "ParticleChart",
+        "shape": "candles",
+        "trend": "volatile"
+      },
+      "hold": 1.4
+    },
+    {
+      "id": "chart-line",
+      "voice": "Đường xu hướng đi lên",
+      "highlight": [
+        "đi lên"
+      ],
+      "visual": {
+        "type": "ParticleChart",
+        "shape": "line",
+        "trend": "up"
+      },
+      "hold": 1.4
+    },
+    {
+      "id": "chart-bars",
+      "voice": "Cột vẽ từ số liệu thật",
+      "highlight": [
+        "số liệu thật"
+      ],
+      "visual": {
+        "type": "ParticleChart",
+        "shape": "bars",
+        "values": [
+          3,
+          5,
+          4,
+          7,
+          9,
+          12
+        ]
+      },
+      "hold": 1.4
+    },
+    {
+      "id": "blocks",
+      "voice": "Từng khối nối vào chuỗi",
+      "highlight": [
+        "Từng khối"
+      ],
+      "visual": {
+        "type": "ParticleBlocks"
+      },
+      "hold": 1.4,
+      "exit": "cut"
+    },
+    {
+      "id": "blocks-broken",
+      "voice": "Sửa một khối, chuỗi đứt gãy",
+      "highlight": [
+        "đứt gãy"
+      ],
+      "visual": {
+        "type": "ParticleBlocks",
+        "grow": [
+          0,
+          0
+        ],
+        "breakAt": 0.5
+      },
+      "hold": 1.4,
+      "enter": "cut"
+    },
+    {
+      "id": "tunnel-rings",
+      "voice": "Bay qua đường hầm ánh sáng",
+      "highlight": [
+        "đường hầm"
+      ],
+      "visual": {
+        "type": "ParticleTunnel",
+        "shape": "rings"
+      },
+      "hold": 1.4
+    },
+    {
+      "id": "tunnel-data",
+      "voice": "Dữ liệu chạy với tốc độ cao",
+      "highlight": [
+        "Dữ liệu"
+      ],
+      "visual": {
+        "type": "ParticleTunnel",
+        "shape": "data"
+      },
+      "hold": 1.4
+    },
+    {
+      "id": "field-columns",
+      "voice": "Hàng chục nghìn địa chỉ mọc lên thành cột",
+      "highlight": [
+        "Hàng chục nghìn"
+      ],
+      "visual": {
+        "type": "ParticleField",
+        "shape": "columns",
+        "count": 30000
+      },
+      "hold": 1.2
+    },
+    {
+      "id": "field-blocks",
+      "voice": "Quy mô lớn như cả một thành phố",
+      "highlight": [
+        "Quy mô lớn"
+      ],
+      "visual": {
+        "type": "ParticleField",
+        "shape": "blocks",
+        "count": 36000,
+        "height": 2
+      },
+      "camera": "field-rise",
+      "hold": 1.2
+    },
+    {
+      "id": "statement",
+      "voice": "Đó không phải cách nó hoạt động",
+      "visual": {
+        "type": "BigStatement",
+        "lines": [
+          "ĐÓ KHÔNG PHẢI",
+          "CÁCH NÓ",
+          "HOẠT ĐỘNG"
+        ],
+        "accent": "HOẠT ĐỘNG"
+      },
+      "hold": 1.2
+    },
+    {
+      "id": "number",
+      "voice": "Cảnh báo chỉ mất mười phút",
+      "highlight": [
+        "mười phút"
+      ],
+      "visual": {
+        "type": "NumberReveal",
+        "value": 10,
+        "suffix": "phút",
+        "label": "Thời gian mỗi khối"
+      },
+      "hold": 1.2
+    },
+    {
+      "id": "code",
+      "voice": "Mã băm che đi khóa công khai",
+      "highlight": [
+        "Mã băm"
+      ],
+      "visual": {
+        "type": "CodeReveal",
+        "text": "0x9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08",
+        "prefix": "0x",
+        "icon": "lock",
+        "label": "Mã băm SHA-256"
+      },
+      "hold": 1.2
+    },
+    {
+      "id": "dau-tieng-viet",
+      "voice": "Địa chỉ ví, khóa bí mật, chữ ký mỹ nghệ, đặt cược, ngữ nghĩa, nhẫn",
+      "highlight": [
+        "Địa chỉ ví",
+        "đặt cược"
+      ],
+      "visual": {
+        "type": "NumberReveal",
+        "value": 60,
+        "suffix": "Ữ Ỹ Ặ Ẫ Ở"
+      },
+      "hold": 1.2
+    }
+  ]
+}
